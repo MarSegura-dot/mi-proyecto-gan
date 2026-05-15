@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generador de Caras (GAN)
+  </title>
+  <link rel="stylesheet" href="style.css">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="background-glow"></div>
+  <div class="page">
+    <header class="hero">
+      <h1>Generador de Contenido (Caras)</h1>
+      <p>Experimenta con los controles para crear un nuevo rostro en cada intento.</p>
+    </header>
+
+    <div class="container">
+      <section class="controls">
+        <h3>Atributos</h3>
+        <div class="control-group">
+          <div class="control-label">
+            <span>Edad</span>
+            <span class="hint">Mayor - Joven</span>
+          </div>
+          <div class="toggle-buttons" data-target="edad">
+            <button type="button" data-value="-2" class="active">Joven</button>
+            <button type="button" data-value="2">Mayor</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>Sonrisa</span>
+            <span class="hint">Desactivado - Activado</span>
+          </div>
+          <div class="toggle-buttons" data-target="sonrisa">
+            <button type="button" data-value="-2" class="active">Desactivado</button>
+            <button type="button" data-value="2">Activado</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>Lentes</span>
+            <span class="hint">Sin - Con</span>
+          </div>
+          <div class="toggle-buttons" data-target="lentes">
+            <button type="button" data-value="-2" class="active">Sin</button>
+            <button type="button" data-value="2">Con</button>
+          </div>
+        </div>
+
+        <button id="generate-button" type="button" class="primary-button">Generar Nueva Persona</button>
+        <div id="loading-spinner" class="spinner" style="display:none;"></div>
+      </section>
+
+      <section class="image-viewer">
+        <div class="image-frame">
+          <img id="generated-image" alt="Imagen generada">
+        </div>
+        <p class="preview-notes">Tip: ajusta los tres controles para lograr combinaciones sorprendentes.</p>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

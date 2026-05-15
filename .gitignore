@@ -1,0 +1,39 @@
+# Python environment folders
+.venv/
+.venv_torch/
+venv/
+ENV/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore PyTorch checkpoint files if any
+*.pt
+*.pth
+*.pkl
+*.ckpt
+
+# Ignore large package folders
+__pypackages__/
+
+# Ignore hidden system files
+*.swp
+*~
